@@ -7,9 +7,10 @@ public class SuperPlayer {
 	protected Boolean bulliedStatus;
 	protected Boolean hasWind;
 
-	public SuperPlayer(String name) {
+	public SuperPlayer(String name, String bool) {
 		super();
 		this.name = name;
+		this.hasWind = Boolean.parseBoolean(bool);
 	}
 
 }
