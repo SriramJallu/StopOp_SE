@@ -29,7 +29,7 @@ public class HandTest extends TestCase {
 		// Test the method
 		assertEquals(1, myHand.getHand().size());
 
-		assertEquals(98, stack.getStackSize());
+		assertEquals(98, stack.getAmountOfCardsOnStack());
 
 	}
 

@@ -189,8 +189,8 @@ public class Game {
 			}
 
 			// Check if card stack is empty and if so re-shuffle discardPile
-			if (stack.getStackSize() == 0) {
-				for (int i = 0; i < discardPile.getStackSize(); i++) {
+			if (stack.getAmountOfCardsOnStack() == 0) {
+				for (int i = 0; i < discardPile.getAmountOfCardsOnStack(); i++) {
 					stack.addDiscardedCard(discardPile.get(i));
 				}
 				stack.shuffle();
