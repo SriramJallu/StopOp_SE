@@ -206,7 +206,7 @@ public class Player {
 		this.playerTable.addCard(selectedCard);		
 	}
 
-	public void setKmProgress(int i, double newParam) {
+	public void setKmProgress(int i) {
 		this.kmProgress = i;	
 	}	
 }
