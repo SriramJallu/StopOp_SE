@@ -295,7 +295,12 @@ public class GameFrame extends JFrame {
     	lblDiscardCounter.setText("" + discardPile.getStackSize());
     	refreshScores(players, currentPlayerIndex);
     	
-    	if (discardPile.getStackSize() != 0) {
+    	updateVisDiscardPile(discardPile);
+    	
+    }
+
+	private void updateVisDiscardPile(Stack discardPile) {
+		if (discardPile.getStackSize() != 0) {
     		
     		String cardPath = discardPile.get(discardPile.getStackSize() - 1).toString();
     		ImageIcon cardIcon = new ImageIcon("data/cards/" + cardPath + ".png");
@@ -306,8 +311,7 @@ public class GameFrame extends JFrame {
     		lblDiscardedCard.setIcon(new ImageIcon(resizedImg));
     		
     	}
-    	
-    }
+	}
     
     public void updatePlayerHand(PlayerHand playerHand) {
     	
