@@ -6,12 +6,8 @@ import java.util.ArrayList;
  * Attributes stored in the class are: name, onBikeStatus, bulliedStatus, hasWind, playerTable, kmProgress, bulliedType, windType, and hand.
  * The player class handles the names of the players and their current statuses.
  */
-public class Player {
+public class Player extends SuperPlayer {
 
-	private String name;
-	private Boolean onBikeStatus;
-	private Boolean bulliedStatus;
-	private Boolean hasWind;
 	private PlayerTable playerTable;
 	private int kmProgress;
 	private String bulliedType;
@@ -23,7 +19,7 @@ public class Player {
 	 * @param name - name of the player
 	 */
 	public Player(String name) {
-		this.name = name;
+		super(name);
 		this.onBikeStatus = false;
 		this.bulliedStatus = false;
 		this.hasWind = false;

@@ -11,13 +11,14 @@ import logic.PlayerTable;
 import logic.Player;
 import logic.Stack;
 import logic.StatusCard;
+import logic.SuperPlayer;
 
 public class PlayerTest extends TestCase {
 
 	// Test Player creation
 	public void testPlayerCreation() {
 		// Create a player
-		Player testPlayer = new Player("Jan");
+		SuperPlayer testPlayer = new Player("Jan");
 
 		// assert that the object was created
 		assertNotNull(testPlayer);

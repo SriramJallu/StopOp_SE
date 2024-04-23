@@ -12,6 +12,7 @@ import logic.KilometerCard;
 import logic.Player;
 import logic.Rules;
 import logic.Stack;
+import logic.SuperPlayer;
 
 import javax.swing.BorderFactory;
 import javax.swing.ImageIcon;
@@ -289,7 +290,7 @@ public class GameFrame extends JFrame {
     	
     }
 
-    public void refreshGameFrame(Stack stack, Stack discardPile, ArrayList <Player> players, Player currentPlayer, Rules rules, int selectedCardIndex, int currentPlayerIndex) {
+    public void refreshGameFrame(Stack stack, Stack discardPile, ArrayList <Player> players, SuperPlayer currentPlayer, Rules rules, int selectedCardIndex, int currentPlayerIndex) {
     
     	lblCardStackCounter.setText("" + stack.getStackSize());
     	lblDiscardCounter.setText("" + discardPile.getStackSize());
