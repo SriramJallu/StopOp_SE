@@ -239,7 +239,7 @@ public class PlayerTest extends TestCase {
 		Player myPlayer = new Player("Test player");
 		assertEquals(0, myPlayer.getKmProgress());
 		
-		myPlayer.setKmProgress(50);
+		myPlayer.setKmProgress(50, 0.0);
 		assertEquals(50, myPlayer.getKmProgress());
 		
 	}

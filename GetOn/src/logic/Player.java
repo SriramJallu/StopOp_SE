@@ -297,8 +297,9 @@ public class Player {
 	 * Method to set the kilometerprogress
 	 * 
 	 * @param i - which is the kilometer's cycled
+	 * @param refactorParam TODO
 	 */
-	public void setKmProgress(int i) {
+	public void setKmProgress(int i, double refactorParam) {
 		this.kmProgress = i;
 	}
 }
