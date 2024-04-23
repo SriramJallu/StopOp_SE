@@ -3,7 +3,7 @@ package test;
 import java.util.Arrays;
 
 import junit.framework.TestCase;
-import logic.CardHand;
+import logic.Hand;
 import logic.Player;
 import logic.Stack;
 
@@ -12,7 +12,7 @@ public class HandTest extends TestCase {
 	// Test hand creation
 	public void testCreateHand() {
 		// Creating stack, hand, and player
-		CardHand myHand = new CardHand();
+		Hand myHand = new Hand();
 
 		// Test the method
 		assertNotNull(myHand);
@@ -23,7 +23,7 @@ public class HandTest extends TestCase {
 		// Creating stack, hand and player
 		Stack stack = new Stack();
 		stack.initializeStack();
-		CardHand myHand = new CardHand();
+		Hand myHand = new Hand();
 		// Draw cards to the hand
 		myHand.addCard(stack.drawTopCard());
 		// Test the method
@@ -36,7 +36,7 @@ public class HandTest extends TestCase {
 	// Test adding cards to the discard pile
 	public void testGet() {
 		// Creating variables for the test
-		CardHand myHand = new CardHand();
+		Hand myHand = new Hand();
 		Stack stack = new Stack();
 
 		// Create stack of cards to test the set up
@@ -51,7 +51,7 @@ public class HandTest extends TestCase {
 	// Test getting the hand
 	public void testGetHand() {
 		// Creating variables for the test
-		CardHand myHand = new CardHand();
+		Hand myHand = new Hand();
 		Stack stack = new Stack();
 
 		// Create stack of cards to test the set up

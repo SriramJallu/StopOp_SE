@@ -2,10 +2,10 @@ package logic;
 
 import java.util.ArrayList;
 
-public class CardHand {
+public class Hand {
 	private ArrayList<Card> hand;
 
-	public CardHand() {
+	public Hand() {
 		this.hand = new ArrayList<>();
 	}
 
