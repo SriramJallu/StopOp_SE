@@ -13,7 +13,7 @@ public class Player {
 	private int kmProgress;
 	private String bulliedType;
 	private String windType;
-	private Hand hand;
+	private CardHand hand;
 
 	// Constructor
 	public Player(String name) {
@@ -25,7 +25,7 @@ public class Player {
 		this.kmProgress = 0;
 		this.bulliedType = null;
 		this.windType = null;
-		this.hand = new Hand();
+		this.hand = new CardHand();
 }
 
 	// Method to change the player name

@@ -5,7 +5,7 @@ import java.util.Arrays;
 import junit.framework.TestCase;
 import logic.BullyCard;
 import logic.Card;
-import logic.Hand;
+import logic.CardHand;
 import logic.KilometerCard;
 import logic.PlayerTable;
 import logic.Player;
@@ -71,7 +71,7 @@ public class PlayerTest extends TestCase {
 	// Test to get the player progress
 	public void testPlayerProgress() {
 		// Creating variables for the test
-		Hand myHand = new Hand();
+		CardHand myHand = new CardHand();
 		Player myPlayer = new Player("Jan");
 
 		// Add Kilometer cards to played cards. Added two SIX to see that duplicates
