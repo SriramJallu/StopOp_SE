@@ -6,7 +6,7 @@ import junit.framework.TestCase;
 import logic.KilometerCard;
 import logic.Player;
 import logic.Card;
-import logic.Stack;
+import logic.CardDeck;
 
 public class KilometerCardTest extends TestCase {
 

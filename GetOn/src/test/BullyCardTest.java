@@ -7,7 +7,7 @@ import logic.BullyCard;
 import logic.Card;
 import logic.KilometerCard;
 import logic.Player;
-import logic.Stack;
+import logic.CardDeck;
 
 public class BullyCardTest extends TestCase {
 

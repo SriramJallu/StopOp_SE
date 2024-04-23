@@ -5,7 +5,7 @@ import java.util.Arrays;
 import junit.framework.TestCase;
 import logic.Hand;
 import logic.Player;
-import logic.Stack;
+import logic.CardDeck;
 
 public class HandTest extends TestCase {
 
@@ -21,7 +21,7 @@ public class HandTest extends TestCase {
 	// Test drawing cards from the stack
 	public void testAddCard() {
 		// Creating stack, hand and player
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 		stack.initializeStack();
 		Hand myHand = new Hand();
 		// Draw cards to the hand
@@ -37,7 +37,7 @@ public class HandTest extends TestCase {
 	public void testGet() {
 		// Creating variables for the test
 		Hand myHand = new Hand();
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 
 		// Create stack of cards to test the set up
 		stack.initializeStack();
@@ -52,7 +52,7 @@ public class HandTest extends TestCase {
 	public void testGetHand() {
 		// Creating variables for the test
 		Hand myHand = new Hand();
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 
 		// Create stack of cards to test the set up
 		stack.initializeStack();

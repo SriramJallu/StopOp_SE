@@ -1,7 +1,7 @@
 package test;
 import logic.KilometerCard;
 import logic.Player;
-import logic.Stack;
+import logic.CardDeck;
 import utilites.WriteJSON;
 
 import java.io.File;
@@ -20,7 +20,7 @@ public class testWriteJSON extends TestCase {
 																		new Player("Kelly")));
 		
 		// Create and initialise stack
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 		stack.initializeStack();
 		stack.mixCards();
 		
@@ -50,7 +50,7 @@ public class testWriteJSON extends TestCase {
 																		new Player("Mark"), 
 																		new Player("Kelly")));
 		
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 		
 		stack.addDiscardedCard(new KilometerCard ("FIVE"));
 		stack.addDiscardedCard(new KilometerCard ("SIX"));

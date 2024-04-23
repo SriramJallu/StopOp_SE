@@ -11,7 +11,7 @@ import javax.swing.border.EmptyBorder;
 import logic.KilometerCard;
 import logic.Player;
 import logic.Rules;
-import logic.Stack;
+import logic.CardDeck;
 
 import javax.swing.BorderFactory;
 import javax.swing.ImageIcon;
@@ -47,7 +47,7 @@ public class GameFrame extends JFrame {
 	
 	private Boolean isExit = false;
 	
-	public GameFrame(Stack stack, Stack discardPile, ArrayList<Player> players, int selectedCardIndex, Rules rules, int currentPlayerIndex) {
+	public GameFrame(CardDeck stack, CardDeck discardPile, ArrayList<Player> players, int selectedCardIndex, Rules rules, int currentPlayerIndex) {
 		
 		this.setVisible(true);
 		this.setAlwaysOnTop(true);
@@ -289,7 +289,7 @@ public class GameFrame extends JFrame {
     	
     }
 
-    public void refreshGameFrame(Stack stack, Stack discardPile, ArrayList <Player> players, Player currentPlayer, Rules rules, int selectedCardIndex, int currentPlayerIndex) {
+    public void refreshGameFrame(CardDeck stack, CardDeck discardPile, ArrayList <Player> players, Player currentPlayer, Rules rules, int selectedCardIndex, int currentPlayerIndex) {
     
     	lblCardStackCounter.setText("" + stack.getStackSize());
     	lblDiscardCounter.setText("" + discardPile.getStackSize());

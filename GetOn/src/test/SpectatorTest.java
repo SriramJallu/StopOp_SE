@@ -4,7 +4,7 @@ import junit.framework.TestCase;
 import logic.KilometerCard;
 import logic.Player;
 import logic.Spectator;
-import logic.Stack;
+import logic.CardDeck;
 
 
 /* Create test spectator object
@@ -23,7 +23,7 @@ public class SpectatorTest extends TestCase {
 		// Create a spectator
 		Spectator testspectator = new Spectator();
 		// Create a current stack
-		Stack stackTest = new Stack();
+		CardDeck stackTest = new CardDeck();
 		stackTest.initializeStack();
 		
 		// Check if the stack is 99

@@ -2,7 +2,7 @@ package test;
 
 import logic.Card;
 import logic.KilometerCard;
-import logic.Stack;
+import logic.CardDeck;
 import logic.StatusCard;
 
 import java.util.ArrayList;
@@ -14,7 +14,7 @@ public class StackTest extends TestCase {
 	// Test to see if a Stack is created
 	public void testStackCreation() {
 		// Create deck
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 		stack.initializeStack();
 
 		// Assert if the deck is created
@@ -24,7 +24,7 @@ public class StackTest extends TestCase {
 	// Test to see if the length of the Stack is equal to 99
 	public void testStackSize() {
 		// Create a stack
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 		stack.initializeStack();
 
 		// Check if the size of the stack is 99
@@ -34,8 +34,8 @@ public class StackTest extends TestCase {
 	// Test to see if the stack is shuffled
 	public void testShuffle() {
 		// Create 2 stacks
-		Stack stack = new Stack();
-		Stack stack2 = new Stack();
+		CardDeck stack = new CardDeck();
+		CardDeck stack2 = new CardDeck();
 		stack.initializeStack();
 		stack2.initializeStack();
 
@@ -52,7 +52,7 @@ public class StackTest extends TestCase {
 	// Test drawCard from the stack
 	public void testDrawTopCard() {
 		// Create a stack
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 		stack.initializeStack();
 
 		// Draw a card from the stack
@@ -67,7 +67,7 @@ public class StackTest extends TestCase {
 	// Test clear()
 	public void testClear() {
 		// Create a stack
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 		stack.initializeStack();
 
 		// clear the stack
@@ -81,7 +81,7 @@ public class StackTest extends TestCase {
 	public void testInitTestStack() {
 
 		// Initialze teststack
-		Stack testStack = new Stack();
+		CardDeck testStack = new CardDeck();
 		testStack.initializeTestStack();
 		
 		//Check the length
@@ -98,7 +98,7 @@ public class StackTest extends TestCase {
 	public void testgetStack() {
 		
 		// Initialze teststack
-		Stack testStack = new Stack();
+		CardDeck testStack = new CardDeck();
 		
 		testStack.addDiscardedCard(new KilometerCard ("FIVE"));
 		testStack.addDiscardedCard(new KilometerCard ("SIX"));

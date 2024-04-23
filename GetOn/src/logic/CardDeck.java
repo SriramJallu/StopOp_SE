@@ -17,11 +17,11 @@ import java.util.List;
 */
 
 
-public class Stack {
+public class CardDeck {
 	private ArrayList<Card> stack;
 	private static final SecureRandom randomNumbers = new SecureRandom();
 
-    public Stack() {
+    public CardDeck() {
         this.stack = new ArrayList<>();
     }
     

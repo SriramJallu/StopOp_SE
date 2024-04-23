@@ -9,7 +9,7 @@ import logic.Hand;
 import logic.KilometerCard;
 import logic.PlayerTable;
 import logic.Player;
-import logic.Stack;
+import logic.CardDeck;
 import logic.StatusCard;
 
 public class PlayerTest extends TestCase {
@@ -27,7 +27,7 @@ public class PlayerTest extends TestCase {
 	public void testGetHand() {
 		// Creating variables for the test
 		Player myPlayer = new Player("Jan");
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 
 		// Create stack of cards to test the set up
 		stack.initializeStack();
@@ -45,7 +45,7 @@ public class PlayerTest extends TestCase {
 	public void testViewHand() {
 		// Creating variables for the test
 		Player myPlayer = new Player("Jan");
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 
 		// Create stack of cards to test the set up
 		stack.initializeStack();
@@ -162,7 +162,7 @@ public class PlayerTest extends TestCase {
 	public void testDrawCard() {
 		// Creating variables for the test
 		Player myPlayer = new Player("Jan");
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 
 		// Create stack of cards to test the set up
 		stack.initializeStack();
@@ -181,7 +181,7 @@ public class PlayerTest extends TestCase {
 	public void testGetCard() {
 		// Creating variables for the test
 		Player myPlayer = new Player("Jan");
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 
 		// Create stack of cards to test the set up
 		stack.initializeStack();
@@ -199,7 +199,7 @@ public class PlayerTest extends TestCase {
 	public void testDiscardCard() {
 		// Creating variables for the test
 		Player myPlayer = new Player("Jan");
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 
 		// Create stack of cards to test the set up
 		stack.initializeStack();
@@ -222,7 +222,7 @@ public class PlayerTest extends TestCase {
 	// Test add card to player table method
 	public void testAddToTable() {
 		Player myPlayer = new Player("Jan");
-		Stack stack = new Stack();
+		CardDeck stack = new CardDeck();
 		stack.initializeStack();
 		Card card = stack.drawTopCard();
 		

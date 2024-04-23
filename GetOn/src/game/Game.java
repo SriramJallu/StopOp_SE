@@ -3,7 +3,7 @@ package game;
 import logic.Card;
 import logic.Player;
 import logic.Rules;
-import logic.Stack;
+import logic.CardDeck;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Scanner;
@@ -46,8 +46,8 @@ public class Game {
 
 		// Initialize rules, stack and discard pile
 		Rules rules = new Rules();
-		Stack stack = new Stack();
-		Stack discardPile = new Stack();
+		CardDeck stack = new CardDeck();
+		CardDeck discardPile = new CardDeck();
 
 		
 		// Create a random stack or test stack depending on which option is chosen

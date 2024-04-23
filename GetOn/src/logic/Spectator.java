@@ -12,7 +12,7 @@ public class Spectator {
 	}
 
 	// Get the stack size from the Stack class
-	public int getStackSize(Stack stack) {
+	public int getStackSize(CardDeck stack) {
 	    return stack.getStackSize();
 	}
 	
