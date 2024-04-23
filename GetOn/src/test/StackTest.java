@@ -4,6 +4,7 @@ import logic.Card;
 import logic.KilometerCard;
 import logic.Stack;
 import logic.StatusCard;
+import logic.SuperStack;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -14,7 +15,7 @@ public class StackTest extends TestCase {
 	// Test to see if a Stack is created
 	public void testStackCreation() {
 		// Create deck
-		Stack stack = new Stack();
+		SuperStack stack = new Stack();
 		stack.initializeStack();
 
 		// Assert if the deck is created
@@ -24,7 +25,7 @@ public class StackTest extends TestCase {
 	// Test to see if the length of the Stack is equal to 99
 	public void testStackSize() {
 		// Create a stack
-		Stack stack = new Stack();
+		SuperStack stack = new Stack();
 		stack.initializeStack();
 
 		// Check if the size of the stack is 99
@@ -35,7 +36,7 @@ public class StackTest extends TestCase {
 	public void testShuffle() {
 		// Create 2 stacks
 		Stack stack = new Stack();
-		Stack stack2 = new Stack();
+		SuperStack stack2 = new Stack();
 		stack.initializeStack();
 		stack2.initializeStack();
 
