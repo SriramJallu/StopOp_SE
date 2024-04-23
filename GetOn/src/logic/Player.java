@@ -19,7 +19,7 @@ public class Player extends SuperPlayer {
 	 * @param name - name of the player
 	 */
 	public Player(String name) {
-		super(name, "true");
+		super(name, true);
 		this.onBikeStatus = false;
 		this.bulliedStatus = false;
 		this.hasWind = false;
