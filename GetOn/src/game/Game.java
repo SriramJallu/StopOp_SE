@@ -55,7 +55,7 @@ public class Game {
 			// Create the initial stack filled with all cards that are used in the game
 			stack.initializeStack();
 			// Shuffle the stack
-			stack.shuffle();
+			stack.mixCards();
 		} else {
 			stack.initializeTestStack();
 			// Updates the player
@@ -193,7 +193,7 @@ public class Game {
 				for (int i = 0; i < discardPile.getStackSize(); i++) {
 					stack.addDiscardedCard(discardPile.get(i));
 				}
-				stack.shuffle();
+				stack.mixCards();
 				discardPile.clear();
 			}
 			

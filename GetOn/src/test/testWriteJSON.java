@@ -22,7 +22,7 @@ public class testWriteJSON extends TestCase {
 		// Create and initialise stack
 		Stack stack = new Stack();
 		stack.initializeStack();
-		stack.shuffle();
+		stack.mixCards();
 		
 		// Give players 5 cards each
 		for (int j = 0; j < 5; j++) {

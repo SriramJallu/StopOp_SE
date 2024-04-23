@@ -40,7 +40,7 @@ public class StackTest extends TestCase {
 		stack2.initializeStack();
 
 		// Shuffle one stack
-		stack.shuffle();
+		stack.mixCards();
 
 		// Check if the stacks are still the same size
 		assertEquals(stack.getStackSize(), stack2.getStackSize());

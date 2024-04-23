@@ -128,7 +128,7 @@ public class Stack {
      * it then iterates through the original stack based on its index.
      * The card is swapped with the random index*/
    
- 	public void shuffle() {
+ 	public void mixCards() {
  	    for (int first = 0; first < stack.size(); first++) {
  	        int second = randomNumbers.nextInt(stack.size());
  	        Card temp = stack.get(first);
