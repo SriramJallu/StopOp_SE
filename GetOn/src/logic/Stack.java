@@ -75,7 +75,19 @@ public class Stack {
             }
         }
         
-    	extractedMethod();
+    	// initialize BullyCard to get its methods
+        BullyCard bullyCard = new BullyCard("CROSSWIND"); 
+        String[] valuesBully = bullyCard.getPossibleValues(); 
+        int[] amountBully = bullyCard.getAmounts(); 
+        
+        // iterate through all values and add the amount of this value to the stack
+        for (int i = 0; i < valuesBully.length; i++) {
+            int times = amountBully[i];
+            for (int j = 0; j < times; j++) { 
+                BullyCard card = new BullyCard(valuesBully[i]);
+                stack.add(card); 
+            }
+        }
         
     	// initialize RepairCard to get its methods
         RepairCard repairCard = new RepairCard("BARRIER_OPEN"); 
@@ -105,22 +117,6 @@ public class Stack {
             }
         }
     }
-
-	private void extractedMethod() {
-		// initialize BullyCard to get its methods
-        BullyCard bullyCard = new BullyCard("CROSSWIND"); 
-        String[] valuesBully = bullyCard.getPossibleValues(); 
-        int[] amountBully = bullyCard.getAmounts(); 
-        
-        // iterate through all values and add the amount of this value to the stack
-        for (int i = 0; i < valuesBully.length; i++) {
-            int times = amountBully[i];
-            for (int j = 0; j < times; j++) { 
-                BullyCard card = new BullyCard(valuesBully[i]);
-                stack.add(card); 
-            }
-        }
-	}
     
     // method to return the stack size
     public int getStackSize() {
