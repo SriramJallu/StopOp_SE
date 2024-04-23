@@ -129,13 +129,17 @@ public class CardDeck {
      * The card is swapped with the random index*/
    
  	public void mixCards() {
- 	    for (int first = 0; first < stack.size(); first++) {
+ 	    extractedMixCards();
+ 	}
+
+	private void extractedMixCards() {
+		for (int first = 0; first < stack.size(); first++) {
  	        int second = randomNumbers.nextInt(stack.size());
  	        Card temp = stack.get(first);
  	        stack.set(first, stack.get(second));
  	        stack.set(second, temp);
  	    }
- 	}
+	}
 
 	public Card drawTopCard() {
 		// Draw the top card from the stack
