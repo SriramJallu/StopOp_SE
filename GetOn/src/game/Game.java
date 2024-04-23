@@ -60,7 +60,7 @@ public class Game {
 			stack.initializeTestStack();
 			// Updates the player
 			for (int i = 0; i < players.size(); i++) {
-				players.get(i).setKmProgress(85);
+				players.get(i).setKmProgress(85, 0.0);
 			}
 		}
 		
