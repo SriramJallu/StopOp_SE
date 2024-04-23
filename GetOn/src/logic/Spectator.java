@@ -13,7 +13,7 @@ public class Spectator {
 
 	// Get the stack size from the Stack class
 	public int getStackSize(Stack stack) {
-	    return stack.getAmountOfCardsOnStack();
+	    return stack.getStackSize();
 	}
 	
 	// View the player's progress from the Spectator class

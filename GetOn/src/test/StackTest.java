@@ -28,7 +28,7 @@ public class StackTest extends TestCase {
 		stack.initializeStack();
 
 		// Check if the size of the stack is 99
-		assertEquals(99, stack.getAmountOfCardsOnStack());
+		assertEquals(99, stack.getStackSize());
 	}
 
 	// Test to see if the stack is shuffled
@@ -43,7 +43,7 @@ public class StackTest extends TestCase {
 		stack.shuffle();
 
 		// Check if the stacks are still the same size
-		assertEquals(stack.getAmountOfCardsOnStack(), stack2.getAmountOfCardsOnStack());
+		assertEquals(stack.getStackSize(), stack2.getStackSize());
 
 		// Check if the stacks are not equals
 		assertFalse(stack.equals(stack2));
@@ -74,7 +74,7 @@ public class StackTest extends TestCase {
 		stack.clear();
 
 		// check if length is zero
-		assertEquals(0, stack.getAmountOfCardsOnStack());
+		assertEquals(0, stack.getStackSize());
 	}
 
 	// Test stack for testing
@@ -85,7 +85,7 @@ public class StackTest extends TestCase {
 		testStack.initializeTestStack();
 		
 		//Check the length
-		assertEquals(19,testStack.getAmountOfCardsOnStack());
+		assertEquals(19,testStack.getStackSize());
 
 		// Draw the top card and check if it is a Get On card
 		Card card = testStack.drawTopCard();

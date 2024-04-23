@@ -119,7 +119,7 @@ public class Stack {
     }
     
     // method to return the stack size
-    public int getAmountOfCardsOnStack() {
+    public int getStackSize() {
     	return stack.size();
     }
     

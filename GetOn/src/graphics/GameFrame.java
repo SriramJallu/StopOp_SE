@@ -291,13 +291,13 @@ public class GameFrame extends JFrame {
 
     public void refreshGameFrame(Stack stack, Stack discardPile, ArrayList <Player> players, Player currentPlayer, Rules rules, int selectedCardIndex, int currentPlayerIndex) {
     
-    	lblCardStackCounter.setText("" + stack.getAmountOfCardsOnStack());
-    	lblDiscardCounter.setText("" + discardPile.getAmountOfCardsOnStack());
+    	lblCardStackCounter.setText("" + stack.getStackSize());
+    	lblDiscardCounter.setText("" + discardPile.getStackSize());
     	refreshScores(players, currentPlayerIndex);
     	
-    	if (discardPile.getAmountOfCardsOnStack() != 0) {
+    	if (discardPile.getStackSize() != 0) {
     		
-    		String cardPath = discardPile.get(discardPile.getAmountOfCardsOnStack() - 1).toString();
+    		String cardPath = discardPile.get(discardPile.getStackSize() - 1).toString();
     		ImageIcon cardIcon = new ImageIcon("data/cards/" + cardPath + ".png");
     		Image originalImg = cardIcon.getImage();
     		int width = lblDiscardedCard.getWidth();
