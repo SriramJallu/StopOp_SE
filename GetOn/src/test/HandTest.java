@@ -22,7 +22,7 @@ public class HandTest extends TestCase {
 		stack.initializeStack();
 		Hand myHand = new Hand();
 		// Draw cards to the hand
-		myHand.addCard(stack.drawTopCard());
+		myHand.addCard(stack.drawTopCard(), 0);
 		// Test the method
 		assertEquals(1, myHand.getHand().size());
 
@@ -40,7 +40,7 @@ public class HandTest extends TestCase {
 		stack.initializeStack();
 
 		// Create a hand
-		myHand.addCard(stack.drawTopCard());
+		myHand.addCard(stack.drawTopCard(), 0);
 
 		assertEquals("KILOMETER_FIVE", myHand.get(0).toString());
 	}
@@ -55,11 +55,11 @@ public class HandTest extends TestCase {
 		stack.initializeStack();
 		
 		// Add 5 cards
-		myHand.addCard(stack.drawTopCard());
-		myHand.addCard(stack.drawTopCard());
-		myHand.addCard(stack.drawTopCard());
-		myHand.addCard(stack.drawTopCard());
-		myHand.addCard(stack.drawTopCard());
+		myHand.addCard(stack.drawTopCard(), 0);
+		myHand.addCard(stack.drawTopCard(), 0);
+		myHand.addCard(stack.drawTopCard(), 0);
+		myHand.addCard(stack.drawTopCard(), 0);
+		myHand.addCard(stack.drawTopCard(), 0);
 		
 		String target = "[KILOMETER_FIVE, KILOMETER_FIVE, KILOMETER_FIVE, KILOMETER_FIVE, KILOMETER_FIVE]";
 		String test = myHand.getHand().toString();

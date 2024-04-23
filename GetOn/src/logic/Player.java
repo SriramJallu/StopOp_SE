@@ -252,7 +252,7 @@ public class Player {
 	 * @param card - card that gets added to the hand
 	 */
 	public void drawCard(Card card) {
-		this.hand.addCard(card);
+		this.hand.addCard(card, 0);
 	}
 
 	/**

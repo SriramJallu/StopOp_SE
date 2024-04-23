@@ -9,7 +9,7 @@ public class Hand {
 		this.hand = new ArrayList<>();
 	}
 
-	public void addCard(Card card) {
+	public void addCard(Card card, int number) {
 		// Add a card to the hand
 		hand.add(card);
 	}
