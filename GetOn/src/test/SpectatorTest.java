@@ -5,6 +5,7 @@ import logic.KilometerCard;
 import logic.Player;
 import logic.Spectator;
 import logic.Stack;
+import logic.person;
 
 
 /* Create test spectator object
@@ -14,14 +15,14 @@ import logic.Stack;
 public class SpectatorTest extends TestCase {
 	
 	public void testViewRules() {
-		Spectator testspectator = new Spectator();
+		person testspectator = new Spectator();
 		String testReturn = testspectator.viewRules();
 		assertNotNull(testReturn);
 	}
 	
 	public void testGetStackSize() {
 		// Create a spectator
-		Spectator testspectator = new Spectator();
+		person testspectator = new Spectator();
 		// Create a current stack
 		Stack stackTest = new Stack();
 		stackTest.initializeStack();
@@ -31,7 +32,7 @@ public class SpectatorTest extends TestCase {
 	}
 	
 	public void testGetProgress() {
-	    Spectator testspectator = new Spectator();
+	    person testspectator = new Spectator();
 	    // Null, because it is not supposed to be the spectator's turn
 	    Player playerProgress = new Player("John Marston");
 	    // Set player and "true" which means you are on a bike
