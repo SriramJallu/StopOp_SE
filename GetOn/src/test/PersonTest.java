@@ -4,7 +4,7 @@ import junit.framework.TestCase;
 import logic.GameMaster;
 import logic.Player;
 
-public class ChangePlayerNameTest extends TestCase {
+public class PersonTest extends TestCase {
 	
 	
 	/* Create a player object 
@@ -15,12 +15,13 @@ public class ChangePlayerNameTest extends TestCase {
 		Player player = new Player("Peter");
 		
 		String newName = "Marcus";
-		player.changeName(newName);
+		player.changeName(newName, player);
 		
 		String testValue = player.getName();
 		
 		assertEquals(newName, testValue);
 	}
+	
 }
 	
 

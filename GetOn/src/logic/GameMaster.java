@@ -23,10 +23,10 @@ public class GameMaster {
 				System.out.println("Name cannot be empty. Please enter a name:");
 			}
 		} while (newName.isEmpty());
-		player.changeName(newName);
+		player.changeName(newName, player);
 		System.out.println("Name updated successfully");
 		
-		player.changeName(newName);
+		player.changeName(newName, player);
 		
 		System.out.printf("Player name changed successfully to %s.", player.getName());
 	}

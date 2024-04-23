@@ -2,10 +2,9 @@ package logic;
 
 import java.util.ArrayList;
 
-public class Player {
+public class Player extends Person {
 
 
-	private String name;
 	private Boolean onBikeStatus;
 	private Boolean bulliedStatus;
 	private Boolean hasWind;
@@ -17,6 +16,7 @@ public class Player {
 
 	// Constructor
 	public Player(String name) {
+		super();
 		this.name = name;
 		this.onBikeStatus = false;
 		this.bulliedStatus = false;
@@ -27,16 +27,6 @@ public class Player {
 		this.windType = null;
 		this.hand = new Hand();
 }
-
-	// Method to change the player name
-	public void changeName(String name) {
-		this.name = name;
-	}
-
-	// Get player's name
-	public String getName() {
-		return name;
-	}
 
 	// View the cards player has in their hand (as a string)
 	public String viewHand() {
