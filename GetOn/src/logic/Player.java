@@ -12,7 +12,7 @@ public class Player extends SuperPlayer {
 	private int kmProgress;
 	private String bulliedType;
 	private String windType;
-	private Hand hand;
+	private Hand playerHand;
 
 	/**
 	 * Constructor of the player class
@@ -27,7 +27,7 @@ public class Player extends SuperPlayer {
 		this.kmProgress = 0;
 		this.bulliedType = null;
 		this.windType = null;
-		this.hand = new Hand();
+		this.playerHand = new Hand();
 	}
 
 	/**
@@ -52,7 +52,7 @@ public class Player extends SuperPlayer {
 	 */
 	public String viewHand() {
 		ArrayList<String> handCards = new ArrayList<>();
-		for (Card card : this.hand.getHand()) {
+		for (Card card : this.playerHand.getHand()) {
 			handCards.add(card.getCardName());
 		}
 		String handCardsString = handCards.toString();
@@ -249,7 +249,7 @@ public class Player extends SuperPlayer {
 	 * @param card - card that gets added to the hand
 	 */
 	public void drawCard(Card card) {
-		this.hand.addCard(card);
+		this.playerHand.addCard(card);
 	}
 
 	/**
@@ -258,7 +258,7 @@ public class Player extends SuperPlayer {
 	 * @return ArrayList<Card> - cards in the player's hand
 	 */
 	public ArrayList<Card> getHand() {
-		return hand.getHand();
+		return playerHand.getHand();
 	}
 
 	/**
@@ -268,7 +268,7 @@ public class Player extends SuperPlayer {
 	 * @return Card - the selected card
 	 */
 	public Card getCard(int selectedCardIndex) {
-		return this.hand.get(selectedCardIndex);
+		return this.playerHand.get(selectedCardIndex);
 	}
 
 	/**
@@ -277,7 +277,7 @@ public class Player extends SuperPlayer {
 	 * @param card - the card the the player wants to discard
 	 */
 	public void discardCard(Card card) {
-		this.hand.discardCard(card);
+		this.playerHand.discardCard(card);
 	}
 
 	/**
