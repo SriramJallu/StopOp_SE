@@ -9,7 +9,13 @@ public class InvincibleBikeTest extends TestCase {
         // Create an InvincibleBike object with material "steel"
         InvincibleBike bike = new InvincibleBike("steel");
         
+        // Test invincible steel bike creation
+        assertNotNull(bike);
+        
         // Check if the material is "steel"
-        assertEquals("steel", bike.getMaterial());
+        String target = "steel";
+        String test = bike.getMaterial();
+        
+        assertTrue(target.equals(test));
     }
 }

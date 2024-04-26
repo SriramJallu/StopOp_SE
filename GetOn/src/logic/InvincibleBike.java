@@ -14,8 +14,7 @@ public class InvincibleBike {
 	public InvincibleBike(String steel) {
 		this.steel = steel;
 	}
-	
-	
+		
 	/**
 	 * Get material of invincible bike
 	 * 
@@ -23,7 +22,4 @@ public class InvincibleBike {
 	public String getMaterial() {
 		return steel;
 	}
-	
-
-	
 }
